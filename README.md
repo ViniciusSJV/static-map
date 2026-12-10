@@ -139,4 +139,4 @@ OpenStreetMap attribution is included in generated images.
 
 ## License
 
-Specify your project license here.
+This project is licensed under the MIT License.
